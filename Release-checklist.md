@@ -18,7 +18,7 @@ DCCL Release Checklist:
         cd ~/deb/src
         tar xfz dccl3_$RELEASE.orig.tar.gz 
         cd dccl3-$RELEASE
-        git clone git@github.com:GobySoft/dccl-debian.git -b 3.0 dccl
+        git clone git@github.com:GobySoft/dccl-debian.git -b 3.0 debian
         cd debian
         dch -i
         # edit release notes for one of the Ubuntu LTS releases
