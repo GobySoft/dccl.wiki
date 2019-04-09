@@ -17,3 +17,8 @@ docker build . -t gobysoft/dccl-ubuntu-build-arm64:18.04.1
 docker push gobysoft/dccl-ubuntu-build-arm64:18.04.1
 ```
 
+## Local builds
+
+```
+circleci local execute --job amd64-bionic-build --env GPG_KEY="$(gpg -a --export-secret-keys A8E48CFF6650A07F6EF2B9AD19478082E2F8D3FE | cat -e | sed 's/\$/\\n/g')"
+```
