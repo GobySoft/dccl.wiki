@@ -36,7 +36,7 @@ deb http://packages.gobysoft.org/ubuntu/release/ bionic/
 deb-src http://packages.gobysoft.org/ubuntu/release/ bionic/
 ```
 
-Continuous (all builds to 3.0)
+Continuous (all commits to 3.0)
 ```
 deb http://packages.gobysoft.org/ubuntu/continuous/ bionic/
 deb-src http://packages.gobysoft.org/ubuntu/continuous/ bionic/
