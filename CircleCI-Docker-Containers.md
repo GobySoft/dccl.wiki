@@ -22,3 +22,22 @@ docker push gobysoft/dccl-ubuntu-build-arm64:18.04.1
 ```
 circleci local execute --job amd64-bionic-build --env GPG_KEY="$(gpg -a --export-secret-keys A8E48CFF6650A07F6EF2B9AD19478082E2F8D3FE | cat -e | sed 's/\$/\\n/g')"
 ```
+
+## To use
+
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 19478082E2F8D3FE
+```
+
+Add to sources.list (as appropriate)
+Release (can substitute other Ubuntu LTS for "bionic" or "debian" for "ubuntu"):
+```
+deb http://packages.gobysoft.org/ubuntu/release/ bionic/
+deb-src http://packages.gobysoft.org/ubuntu/release/ bionic/
+```
+
+Continuous (all builds to 3.0)
+```
+deb http://packages.gobysoft.org/ubuntu/continuous/ bionic/
+deb-src http://packages.gobysoft.org/ubuntu/continuous/ bionic/
+```
