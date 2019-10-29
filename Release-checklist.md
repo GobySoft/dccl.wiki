@@ -20,13 +20,13 @@ DCCL Release Checklist:
         cd debian	
         # edit release notes for one of the Ubuntu LTS releases	
         emacs changelog
-        debuild -S -sa	
+        debuild -S -sa -kA422D0D21761C03962BB354633723E2F080B6743
 
  * Edit changelog for the other Ubuntu LTS releases	
 
         emacs changelog 	
         # change release name and release distro	
-        debuild -S -sd	
+        debuild -S -sd -kA422D0D21761C03962BB354633723E2F080B6743
 
  * Upload to PPA	
 
